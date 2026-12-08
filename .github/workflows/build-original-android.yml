@@ -30,7 +30,7 @@ jobs:
           cache: gradle
 
       - name: Install web dependencies
-        run: npm ci
+        run: npm install
 
       - name: Build official Android debug APK
         run: |
